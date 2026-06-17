@@ -1,0 +1,186 @@
+/*sec1*/
+.p{
+    height: 100vh;
+    width: 100%;
+
+    position: relative;
+
+    background: url(./img/katakana-chart-japanese-alphabet-busuu.jpg);
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+.pa{
+    position: relative;
+    z-index: 1;
+    color: white;
+    font-size: large;
+}
+.p::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+}
+.sui{
+    color: #041b77;
+    font-size: larger;
+}
+.btn1{
+    padding: 15px 25px;
+    border-radius: 10px;
+    border: none;
+    margin: 10px;
+    background: #041b77;
+    color: white;
+}
+.btn1:hover{
+    background-color: aqua;
+    color: #041b77;
+}
+.btn2{
+    padding: 15px 25px;
+    border-radius: 10px;
+    border: 3px solid #041b77;
+    background: transparent;
+    color: white;
+}
+.btn2:hover{
+    background-color: aqua;
+    color: #041b77;
+}
+
+
+
+/*sec2*/
+
+.desc{
+    display: flex;
+   
+    flex-direction: row;
+    flex-wrap: wrap;
+   
+    margin-top: 10ch;  
+  
+}
+.chlid{
+    width: 50%;
+}
+.img1{
+    width: 90%;
+}
+.textt{
+    color: #041b77;
+   
+   
+    
+}
+.unorder{
+margin-top: 8ch;
+font-style: oblique;
+font-weight: 700;
+line-height: 3ch;
+font-size: larger;
+}
+.para {
+    margin-top: 4ch;
+    line-height: 3ch;
+    
+}
+
+/*sec3*/
+.history{
+     display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+   margin-left: 3ch;
+    margin-top: 11ch; 
+}
+.chlid2{
+    width: 50%;
+}
+.tex{
+    color: #041b77;
+
+}
+.par{
+    line-height: 4ch;
+    font-weight: 700;
+}
+.img2{
+    height: 200%;
+    margin-top: 2ch; 
+    
+
+}
+
+/*sec4*/
+.ser{
+    text-align: center;
+    color: #041b77;
+    margin-top: 3cm;
+}
+.parent{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    margin-top: 10ch;
+    margin-left: 10ch;
+
+}
+.chlid3{
+    width: 30%;
+}
+.ser1{
+    width: 80%;
+}
+.ser2{
+width: 90%;
+height: 70%;
+}
+.ser3{
+    width: 97%;
+    height: 70%;
+    margin-left: 4ch;
+}
+.pser{
+    font-size: larger;
+}
+
+
+.h{
+    margin-left: 10ch;
+    color: #041b77;
+}
+.h1{
+    margin-left: 5ch;
+    color: #041b77;
+    
+}
+.ps1{
+    text-align: center;
+    margin-right: 7ch;
+}
+.ps3{
+    text-align: center;
+}
+
+/*sec5*/
+.sec5{
+    background-color: black;
+    margin-top: 10ch;
+    height: 15vh;
+    text-align: center;
+    color: white;
+   
+    
+}
+.copy{
+    padding-top: 3ch;
+    font-size: larger;
+}
